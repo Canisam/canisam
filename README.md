@@ -1,101 +1,102 @@
-# 👋 Hi there, I'm Saransh Tripathi!  
+<h1 align="center">Hi, I'm Saransh Tripathi 👋</h1>
+<p align="center">
+  <b>AI/ML Engineer (entry-level) · Full-stack developer · Gurugram, India</b><br/>
+  I build practical LLM features on top of solid backend engineering, and I write up what I learn.
+</p>
 
-## 🚀 Software Engineer | Full-Stack Developer | Lifelong Learner  
-
-I'm a fresher passionate about building scalable, user-friendly, and impactful software solutions. With a strong foundation in **MERN stack development**, I'm exploring **Machine Learning** to develop innovative solutions that create a social impact.  
-
----
-
-## 🌟 Skills  
-- **Frontend**: JavaScript, React, Next.js, Tailwind CSS, Material-UI  
-- **Backend**: Node.js, Express.js, Python, PHP  
-- **Database**: MongoDB, MySQL  
-- **Tools & Others**: Git, Prisma, REST APIs, Nodemailer  
-
-- 🌱 **Currently Learning**:  
-  - Machine Learning fundamentals and their integration into real-world applications.  
-  - Advanced Next.js concepts for scalable web apps.  
+<p align="center">
+  <a href="https://linkedin.com/in/saransh-tripathi"><img src="https://img.shields.io/badge/LinkedIn-saransh--tripathi-0A66C2?logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:saranshtripathi27@gmail.com"><img src="https://img.shields.io/badge/Email-saranshtripathi27%40gmail.com-D14836?logo=gmail&logoColor=white"/></a>
+</p>
 
 ---
 
-## 🔭 **Projects**  
+## 🧭 About me
 
-### 1. Serenity Space: E-Therapy Web App  
-- **Technologies**: Next.js, Prisma, MongoDB, Machine Learning, NLP  
-- **Description**:  
-  - Connects users with licensed therapists for personalized guidance and support.  
-  - Fosters community engagement through secure forums and support groups.  
-  - Provides accessible resources and tools for mental well-being.  
-
----
-
-### 2. News-Flow  
-- **Technologies**: MERN Stack (MongoDB, Express.js, React, Node.js)  
-- **Description**:  
-  - Developed a news management platform for seamless data handling and display.  
-  - Integrated Nodemailer for automated email notifications about the latest news.  
-  - Implemented RESTful APIs for efficient backend data retrieval and manipulation.  
+- 🎓 B.Sc. (Hons. with Research) in Information Technology, AKS University, Satna: **CGPA 9.07/10**
+- 🤖 Python + LLM integration (Gemini API), structured JSON extraction, REST microservices
+- 🧪 Published my undergraduate research on depression detection from text (IJRDET, June 2026)
+- 🧑‍🏫 Taught Python and Intro-to-AI workshops to freshers and led them to **250+ Microsoft Learn certifications**
+- 📚 Currently learning: **RAG** (chunking, embeddings, vector search, reranking) and **SQL agents** (text-to-SQL with tool-calling)
 
 ---
 
-### 3. UDER Full-Stack Implementation  
-- **Repository**: [UDER Full-Stack Implementation](https://github.com/Canisam/Full-Stack-App/tree/main/uder-full-stack-implementation)  
-- **Description**:  
-  - Created a full-stack platform featuring real-time data synchronization and interactive UI.  
-  - Designed with React for frontend and Node.js with MongoDB for backend.  
-  - Includes robust user authentication and CRUD operations.  
+## 🛤️ My journey: from web developer to AI engineer
+
+| Stage | What happened | What I took from it |
+|---|---|---|
+| **School** | Studied PCB (Physics, Chemistry, Biology), then switched to IT | Comfortable with experiments and evidence |
+| **B.Sc. IT (2022–2026)** | Python, databases, web development; chose the Hons. with Research track | Learned to measure things, not just build them |
+| **Web development** | React, Next.js, Node/Express, NestJS, MongoDB, PostgreSQL, JWT auth | A solid backend and API foundation, which is what AI features sit on |
+| **First real AI integration** | Built a resume-parsing service: Python microservice calls the **Gemini API** and returns **structured JSON** that auto-fills an ATS builder | LLM output is only useful once it's constrained, validated and wired into a real system |
+| **Serenity Space** | Built a mental-health app: breathing and grounding exercises, content cards, and a **Gemini-powered chat** whose responses recommend cards and exercises | Prompt design and product design are one problem |
+| **Research** | Compared **Logistic Regression vs XGBoost** on 7,731 Reddit posts with TF-IDF features | Be honest about limits: subreddit-derived labels can flatter accuracy |
+| **Now** | Closing the gap on RAG and agentic workflows | Build it, then write about it |
 
 ---
 
-### 4. EMS Platform  
-- **Repository**: [EMS Platform](https://github.com/Canisam/React/tree/main/ems-main)  
-- **Description**:  
-  - Designed and developed an Employee Management System (EMS) using React and Node.js.  
-  - Features real-time employee data tracking, role-based permissions, and intuitive user experience.  
-  - Optimized for performance, handling large-scale employee records seamlessly.  
+## 🧱 Things I've built
+
+### 📄 AI resume parser (Insightful Technologies, 2024–2025)
+React upload → Cloudinary storage → **Python microservice → Gemini API** → fixed-schema **JSON** → ATS resume builder (MongoDB-backed backend).
+`Python` `Gemini API` `REST` `MongoDB` `React` `Postman`
+<!-- add repo link here if public -->
+
+### 🌿 Serenity Space: mental-health companion app
+Breathing exercises for stress, grounding exercises for anxiety, and a Gemini chat whose output drives recommendations to in-app cards and exercises.
+`Gemini API` `Prompt engineering`
+<!-- add repo link and tech stack here -->
+
+### 💰 Amanat: personal-finance app (FIA Technology Services, 2025)
+React dashboard (budget, income, expense modules on live REST APIs) plus core Flutter screens, with multilingual support.
+`React` `Flutter` `REST`
+
+### 🏡 Homestay websites (volunteer)
+Built and launched [maatilivingcommunity.com](https://maatilivingcommunity.com) and [thestoneheritage.in](https://thestoneheritage.in) for two homestays in Uttarakhand.
 
 ---
 
-## 📈 **Experience**  
+## 🔬 Research
 
-### LinkUp Manpower | IT Intern  
-- **Timeline**: April 2024 - June 2024  
-- Reduced data entry errors by 95% with automated validation.  
-- Processed over 500+ client records monthly with an 80% efficiency boost.  
-- Replaced manual paperwork with secure digital storage for cost savings.  
+**Comparative Analysis of Logistic Regression and XGBoost for Depression Detection from Reddit Posts**
+*S. Tripathi, P. Singh, N. Tripathi, International Journal of Recent Development in Engineering and Technology (IJRDET), Vol. 15, Issue 06, June 2026.*
 
----
+| Model | Accuracy | ROC-AUC | Precision (depressive) | Recall (depressive) | F1 |
+|---|---|---|---|---|---|
+| Logistic Regression | 94.44% | 0.986 | 0.97 | 0.91 | 0.94 |
+| XGBoost | 94.70% | 0.981 | 0.99 | 0.91 | 0.94 |
 
-### GIAR | Web Developer (Remote)  
-- **Timeline**: September 2023 - March 2024  
-- Designed and deployed GIAR's official website, improving user engagement by 50%.  
-- Ensured 99.9% uptime through optimized hosting solutions.  
+- **Data:** 7,731 posts (3,831 depressive / 3,900 control); stratified 80:20 split, `random_state=42`
+- **Pipeline:** URL/HTML/username cleaning → stopword removal (negations kept) → lemmatization → TF-IDF → classifiers
+- **Takeaway:** a 0.26-point gap between models suggests the **feature representation mattered more than the algorithm**
+- **Limits I state openly:** labels come from subreddit membership, not clinical diagnosis; sarcasm and single-platform bias are not handled
 
----
-
-## 📫 Contact Me  
-- **Email**: saranshtripathi27@gmail.com  
-- **LinkedIn**: [Saransh Tripathi](https://www.linkedin.com/in/saransh-tripathi/)  
-- **Portfolio**: [www.saransh101.netlify.app](https://www.saransh101.netlify.app)  
-- **GitHub**: [Canisam](https://github.com/Canisam)  
+I also authored a review article on AI-based depression detection (classical ML, transformers, multimodal fusion, explainable AI, LLMs).
 
 ---
 
-## 🎯 Fun Fact  
-I love bridging technology with creativity, whether it's through web development or exploring how ML can transform mental health tools. When I'm not coding, you might find me brainstorming new ideas or diving into content creation!  
+## 🛠️ Tech stack
+
+**GenAI & ML:** ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/-scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![XGBoost](https://img.shields.io/badge/-XGBoost-189AB4) ![Gemini](https://img.shields.io/badge/-Gemini_API-4285F4?logo=googlegemini&logoColor=white) ![pandas](https://img.shields.io/badge/-pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white)
+
+**Backend:** ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white)
+
+**Frontend:** ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white) ![Flutter](https://img.shields.io/badge/-Flutter-02569B?logo=flutter&logoColor=white)
+
+**Data & infra:** ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
 
 ---
 
-## 📊 GitHub Stats  
-![Saransh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Canisam&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Canisam&layout=compact&theme=radical)  
+## 🎯 Currently working on
+
+- [ ] A **PDF RAG assistant**: chunking, embeddings, vector index, top-k retrieval, grounded answers
+- [ ] A **text-to-SQL agent** over a sample Postgres database: schema-aware prompts, read-only role, query validation, retry on error
+- [ ] Writing short notes on what worked and what didn't
 
 ---
 
-## ✨ Unique Section: "Code. Build. Repeat. 🚀"  
-_"Innovating the future one line of code at a time."_  
-[![Saransh's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Canisam&theme=redical)](https://github.com/Canisam)  
+## 🤝 Mentoring
 
----
+I enjoy making hard things simple. I've run Python and Intro-to-AI workshops for freshers and helped them reach **250+ Microsoft Learn certifications**. If you're starting out in AI or web dev, feel free to reach out.
 
-### 🤝 Let's Build Something Amazing Together!  
+<p align="center"><i>Always happy to talk about LLM integration, backend design, or breaking into AI as a fresher.</i></p>
